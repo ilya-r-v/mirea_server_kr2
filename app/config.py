@@ -1,0 +1,5 @@
+import os
+
+SECRET_KEY = os.getenv("SECRET_KEY", "hfuhfuw832jid_92383h")
+SESSION_DURATION = 300
+RENEW_THRESHOLD = 180    
